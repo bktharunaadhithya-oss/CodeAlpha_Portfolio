@@ -2,7 +2,7 @@
 
 A 3D interactive personal portfolio built with HTML, CSS, JavaScript and [three.js](https://threejs.org/).
 
-**Live site:** https://bktharunaadhithya-oss.github.io/CodeAlpha_Portfolio/
+**Live site:** [https://bktharunaadhithya-oss.github.io/CodeAlpha_Portfolio/](https://bktharunaadhithya-oss.github.io/CodeAlpha_Portfolio/)
 
 ## Features
 
