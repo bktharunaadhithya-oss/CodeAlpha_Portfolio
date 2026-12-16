@@ -1,57 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Tharun – Portfolio</title>
-<meta name="claude:search" content="Personal developer portfolio with an interactive 3D scene built in three.js. The camera flies in to a glowing wireframe core with clickable orbiting skill spheres and a rotating 3D carousel of GitHub projects. Dark navy with teal and amber accents. Also called a 3D résumé or creative developer site.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Tharun Aadhithya B K: a student developer. Explore my projects, skills and achievements in an interactive 3D portfolio.">
-<meta property="og:title" content="Tharun – 3D Portfolio">
-<meta property="og:description" content="Explore my projects, skills and achievements in an interactive 3D portfolio.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;500&display=swap">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<canvas id="scene" aria-hidden="true"></canvas>
-<div id="loader"><span>Loading Tharun’s universe…</span><div id="bar"><i></i></div></div>
-<canvas id="fx" aria-hidden="true"></canvas>
-<div id="toast" role="status"></div>
-<nav><b>Tharun</b><div><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div></nav>
-<main>
-<section id="home">
-  <h1>Hi, I’m Tharun.</h1>
-  <p class="lead">I build things with Python and the web, and I’m learning to make them interactive.</p>
-  <div class="btns"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
-</section>
-<section id="about">
-  <h2>About me</h2>
-  <p class="lead">I’m a student who loves building things with code.</p>
-  <p>I like turning ideas into working tools: scripts that process images, reports that generate themselves, and pages you can click around in. On GitHub I’ve earned the Pull Shark badge for merged pull requests, and I enjoy building with other people. </p>
-  <div id="stats"></div>
-</section>
-<section id="skills">
-  <h2>Skills</h2>
-  <p>Drag to spin the scene. Hover a sphere to enlarge it and click it to read more.</p>
-  <div id="skillbox"><strong>Pick a sphere</strong><span>Each one is a tool I use.</span></div>
-</section>
-<section id="projects">
-  <div><h2>Projects</h2><p>Click a side panel to bring it to the front. Click the front panel to open it on GitHub. Arrow keys work too.</p></div>
-  <div><div class="detail"><p id="pdesc"></p><div class="tags" id="pg"></div><a class="btn solid chip" id="pl" target="_blank" rel="noopener">Open on GitHub</a></div><div class="btns"><button class="btn chip" id="prev" aria-label="Previous project">Previous</button><div class="btns" id="chips" style="margin:0"></div><button class="btn chip" id="next" aria-label="Next project">Next</button></div></div>
-</section>
-<section id="achievements">
-  <div><h2>Achievements</h2><p>Hover the floating folder to see what’s inside, then hover a file to preview it. On a phone, tap the folder.</p></div>
-  <div id="files" aria-label="Files in the folder"></div>
-</section>
-<section id="contact">
-  <h2>Let’s talk</h2>
-  <p class="lead">Want to work together or just say hi? Send me a message.</p>
-  <form id="cf"><input name="n" placeholder="Your name" required aria-label="Your name"><input name="e" type="email" placeholder="Your email" required aria-label="Your email"><textarea name="m" rows="4" placeholder="Your message" required aria-label="Your message"></textarea><button class="btn solid" type="submit">Send message</button></form>
-  <div class="btns"><a class="btn solid" href="mailto:tharunind14@gmail.com">Email me</a><a class="btn" href="https://github.com/bktharunaadhithya-oss" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/tharun-aadhithya-b-k-562a66428/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="#">Download résumé</a></div>
-</section>
-</main>
-<footer>Built with HTML, CSS and three.js.</footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="script.js"></script>
+<head>
+  <meta charset="utf-8">
+  <title>Tharun – Portfolio</title>
+  <meta name="claude:search"
+    content="Personal developer portfolio with an interactive 3D scene built in three.js. The camera flies in to a glowing wireframe core with clickable orbiting skill spheres and a rotating 3D carousel of GitHub projects. Dark navy with teal and amber accents. Also called a 3D résumé or creative developer site.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description"
+    content="Tharun Aadhithya B K: a student developer. Explore my projects, skills and achievements in an interactive 3D portfolio.">
+  <meta property="og:title" content="Tharun – 3D Portfolio">
+  <meta property="og:description"
+    content="Explore my projects, skills and achievements in an interactive 3D portfolio.">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="loader"><span>Loading Tharun’s universe…</span>
+    <div id="bar"><i></i></div>
+  </div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="toast" role="status"></div>
+  <nav><b>Tharun</b>
+    <div><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a
+        href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+  </nav>
+  <main>
+    <section id="home">
+      <h1>Hi, I’m Tharun.</h1>
+      <p class="lead">I build things with Python and the web, and I’m learning to make them interactive.</p>
+      <div class="btns"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="#contact">Contact
+          me</a></div>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p class="lead">I’m a student who loves building things with code.</p>
+      <p>I like turning ideas into working tools: scripts that process images, reports that generate themselves, and
+        pages you can click around in. On GitHub I’ve earned the Pull Shark badge for merged pull requests, and I enjoy
+        building with other people. </p>
+      <div id="stats"></div>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>Drag to spin the scene. Hover a sphere to enlarge it and click it to read more.</p>
+      <div id="skillbox"><strong>Pick a sphere</strong><span>Each one is a tool I use.</span></div>
+    </section>
+    <section id="projects">
+      <div>
+        <h2>Projects</h2>
+        <p>Click a side panel to bring it to the front. Click the front panel to open it on GitHub. Arrow keys work too.
+        </p>
+      </div>
+      <div>
+        <div class="detail">
+          <p id="pdesc"></p>
+          <div class="tags" id="pg"></div><a class="btn solid chip" id="pl" target="_blank" rel="noopener">Open on
+            GitHub</a>
+        </div>
+        <div class="btns"><button class="btn chip" id="prev" aria-label="Previous project">Previous</button>
+          <div class="btns" id="chips" style="margin:0"></div><button class="btn chip" id="next"
+            aria-label="Next project">Next</button>
+        </div>
+      </div>
+    </section>
+    <section id="achievements">
+      <div>
+        <h2>Achievements</h2>
+        <p>Hover the floating folder to see what’s inside, then hover a file to preview it. On a phone, tap the folder.
+        </p>
+      </div>
+      <div id="files" aria-label="Files in the folder"></div>
+    </section>
+    <section id="contact">
+      <h2>Let’s talk</h2>
+      <p class="lead">Want to work together or just say hi? Send me a message.</p>
+      <form id="cf"><input name="n" placeholder="Your name" required aria-label="Your name"><input name="e" type="email"
+          placeholder="Your email" required aria-label="Your email"><textarea name="m" rows="4"
+          placeholder="Your message" required aria-label="Your message"></textarea><button class="btn solid"
+          type="submit">Send message</button></form>
+      <div class="btns"><a class="btn solid" href="mailto:tharunind14@gmail.com">Email me</a><a class="btn"
+          href="https://github.com/bktharunaadhithya-oss" target="_blank" rel="noopener">GitHub</a><a class="btn"
+          href="https://www.linkedin.com/in/tharun-aadhithya-b-k-562a66428/" target="_blank"
+          rel="noopener">LinkedIn</a><a class="btn" href="#">Download résumé</a></div>
+    </section>
+  </main>
+  <footer>Built with HTML, CSS and three.js.</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
